@@ -1,5 +1,10 @@
 # Shamir Mnemonic TypeScript
 
+[![npm version](https://img.shields.io/npm/v/shamir-mnemonic-ts)](https://www.npmjs.com/package/shamir-mnemonic-ts)
+[![license](https://img.shields.io/npm/l/shamir-mnemonic-ts)](./LICENSE)
+[![node](https://img.shields.io/node/v/shamir-mnemonic-ts)](https://nodejs.org)
+[![dependencies](https://img.shields.io/badge/runtime%20dependencies-0-brightgreen)](./package.json)
+
 TypeScript implementation of [SLIP-0039](https://github.com/satoshilabs/slips/blob/master/slip-0039.md) Shamir Secret Sharing: split any secret of the right size (e.g. 16, 20, 24, 28, 32 or 64 bytes, i.e. 128 to 512 bits) into mnemonic shares, then recover it from a sufficient subset of them.
 
 This is a complete conversion of the Python [python-shamir-mnemonic](https://github.com/trezor/python-shamir-mnemonic/tree/master) reference implementation to TypeScript for Node.js.
