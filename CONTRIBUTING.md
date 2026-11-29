@@ -156,7 +156,7 @@ Pull requests are the best way to contribute code changes. Please follow the pro
 
 - Keep PRs focused and reasonably sized
 - One feature or fix per PR
-- Ensure `npm test` and `npm run test:dist` pass
+- Ensure `npm test` and `npm run test:dist` pass. CI runs them on every pull request and every push to `main` on Node.js 18, 20, 22 and 24, along with `npm audit --audit-level=high` and `npm pack --dry-run`
 - Be responsive to review feedback
 - Update your PR if requested
 

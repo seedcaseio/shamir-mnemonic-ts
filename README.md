@@ -1,5 +1,6 @@
 # Shamir Mnemonic TypeScript
 
+[![CI](https://github.com/seedcaseio/shamir-mnemonic-ts/actions/workflows/ci.yml/badge.svg)](https://github.com/seedcaseio/shamir-mnemonic-ts/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/shamir-mnemonic-ts)](https://www.npmjs.com/package/shamir-mnemonic-ts)
 [![license](https://img.shields.io/npm/l/shamir-mnemonic-ts)](./LICENSE)
 [![node](https://img.shields.io/node/v/shamir-mnemonic-ts)](https://nodejs.org)
